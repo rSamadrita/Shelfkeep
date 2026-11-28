@@ -1,11 +1,18 @@
-<div align="center">
+# ShelfKeep — Personal Product Link Vault
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+ShelfKeep is a cross-store wishlist vault for saving, organizing, and backing up your favorite product links from any shopping app (Amazon, Flipkart, Myntra, Etsy, Nike, Target, and more) in one place.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Cross-Store Capture**: Paste any `http(s)://` product link with automatic store detection plus manual title, price, currency, collection, priority, image URL, and notes.
+- **Cloud Sync**: Private per-user persistence powered by Google Sign-In and Cloud Firestore.
+- **Editorial Boutique Gallery**: Bright white and maroon gallery layout with search, collection tabs, store filter, status filter, and sorting.
+- **Collections & Purchased Archive**: Create, rename, and organize collections, and track items you have already purchased.
+- **Portable JSON Backup**: Export and import your entire vault as a `.json` file anytime.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Local Development
 
-</div>
+```bash
+npm install
+npm run dev
+```
